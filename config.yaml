@@ -1,0 +1,3 @@
+agent:
+  service_name: myproj-go
+  backend_service: localhost:11800
